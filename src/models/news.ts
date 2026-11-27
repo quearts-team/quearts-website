@@ -18,11 +18,11 @@ const news: News[] = [
     links: linksOf('ripuru')
   },
   {
-    slug: 'sutari-yamai',
+    slug: 'sutarinoyamai',
     category: 'music',
     title: '「廃りの病」を公開しました',
     releasedAt: '2026-09-18',
-    links: linksOf('sutari-yamai')
+    links: linksOf('sutarinoyamai')
   },
   {
     slug: 'tokeru',

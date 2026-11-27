@@ -14,7 +14,7 @@ const { song } = Astro.props;
 >
   {/* 音楽画像 */}
   <img
-    src={`/assets/songs/${song.slug}.png`}
+    src={`/assets/thumbnails/${song.slug}.png`}
     alt={song.slug}
     class="w-full sm:w-[55%] aspect-video object-cover p-5 pb-0 sm:pb-5 rounded-4xl"
   />
@@ -29,8 +29,14 @@ const { song } = Astro.props;
       <dd class="m-0">{song.singer}</dd>
       <dt class="kicker self-center">Release</dt>
       <dd class="m-0">{song.releasedAt}</dd>
-      <dt class="kicker self-center">Role</dt>
-      <dd class="m-0">{song.role}</dd>
+      {
+        song.role && (
+          <>
+            <dt class="kicker self-center">Role</dt>
+            <dd class="m-0">{song.role}</dd>
+          </>
+        )
+      }
     </dl>
     {/* youtube, niconico, piapuroのリンク */}
     <SongLinks

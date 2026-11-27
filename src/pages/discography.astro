@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "#/layouts/BaseLayout.astro";
 import Reveal from "#/components/Reveal.astro";
-import { DiscoSongs } from "#/models/songs";
+import { songs } from "#/models/songs";
 import SquareSongCard from "#/components/discography/SquareSongCard.astro";
 ---
 
@@ -11,10 +11,15 @@ import SquareSongCard from "#/components/discography/SquareSongCard.astro";
       <h1 class="display text-center text-3xl sm:text-5xl">Discography</h1>
       <hr class="rule-line mt-8" />
     </Reveal>
-    <Reveal class="mt-12">
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
-        {DiscoSongs.map((song) => <SquareSongCard song={song} />)}
-      </div>
-    </Reveal>
+    {/* カード1枚ずつを Reveal にする（一覧全体を包むと、長すぎて threshold に届かない） */}
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-7">
+      {
+        songs.map((song) => (
+          <Reveal class="h-full">
+            <SquareSongCard song={song} class="h-full" />
+          </Reveal>
+        ))
+      }
+    </div>
   </main>
 </BaseLayout>

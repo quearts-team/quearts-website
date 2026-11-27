@@ -1,0 +1,486 @@
+[
+  {
+    "slug": "yasousekai",
+    "title": "夜想世界",
+    "releasedAt": "2026-11-24",
+    "singer": "宮舞モカ",
+    "role": "作編曲・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=Jrc2c2hKEWA"
+    }
+  },
+  {
+    "slug": "hanawosoeteyo",
+    "title": "花をそえてよ",
+    "releasedAt": "2026-11-13",
+    "singer": "初音ミク",
+    "role": "作編曲・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=AZp_EGCbvas"
+    }
+  },
+  {
+    "slug": "oogasuta",
+    "title": "オーガスタ",
+    "releasedAt": "2026-11-13",
+    "singer": "柳葉 天",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=A4jDHcxBs5Q"
+    }
+  },
+  {
+    "slug": "shinkyou",
+    "title": "深響",
+    "releasedAt": "2026-11-13",
+    "singer": "PicoRi",
+    "role": "音楽・MIX・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=j1geHH_25xk"
+    }
+  },
+  {
+    "slug": "hidamaritoyohaku",
+    "title": "陽だまりと余白",
+    "releasedAt": "2026-11-13",
+    "singer": "山瀬茜心",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=XuSOCi5Y87g"
+    }
+  },
+  {
+    "slug": "watashinonoizu",
+    "title": "わたしのノイズ",
+    "releasedAt": "2026-11-13",
+    "singer": "",
+    "role": "音楽・MIX",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=SLlTeeBe3WQ"
+    }
+  },
+  {
+    "slug": "kagedokeiwatomaranai",
+    "title": "影時計は止まらない",
+    "releasedAt": "2026-11-13",
+    "singer": "小鳥遊らら",
+    "role": "作曲・編曲・MIX",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=MKPU-umpICE"
+    }
+  },
+  {
+    "slug": "shinku",
+    "title": "シンク",
+    "releasedAt": "2026-11-13",
+    "singer": "薄明ﾁｬﾝ",
+    "role": "音楽・MIX・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=364XGbmY1qw"
+    }
+  },
+  {
+    "slug": "majinainouta",
+    "title": "まじないのうた",
+    "releasedAt": "2026-11-13",
+    "singer": "魔女ルンナ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=EI0zVbKUfuM"
+    }
+  },
+  {
+    "slug": "hitohira",
+    "title": "ひとひら",
+    "releasedAt": "2026-10-23",
+    "singer": "初音ミク・宮舞モカ・雨衣",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=DbVIVFZRGOk"
+    }
+  },
+  {
+    "slug": "midnightlog",
+    "title": "Midnight Log",
+    "releasedAt": "2026-10-12",
+    "singer": "こんそめりんご・折木なる",
+    "role": "作曲",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=rzZJBRnwS8A"
+    }
+  },
+  {
+    "slug": "biribirixnow",
+    "title": "ビリビリ× NOW",
+    "releasedAt": "2026-09-26",
+    "singer": "水音ラル",
+    "role": "編曲・MIX",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=jCwdqqYRGCA"
+    }
+  },
+  {
+    "slug": "ripuru",
+    "title": "リプル",
+    "releasedAt": "2026-09-24",
+    "singer": "宮舞モカ",
+    "role": "音楽・一部映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=8Btgmcf-ktY",
+      "piapro": "https://piapro.jp/t/gIzw"
+    }
+  },
+  {
+    "slug": "sutarinoyamai",
+    "title": "廃りの病",
+    "releasedAt": "2026-09-18",
+    "singer": "宮舞モカ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=IEN00uTCRBg",
+      "niconico": "https://www.nicovideo.jp/watch/sm46814719",
+      "piapro": "https://piapro.jp/t/ecXC"
+    }
+  },
+  {
+    "slug": "tokeru",
+    "title": "とける",
+    "releasedAt": "2026-08-20",
+    "singer": "初音ミク",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=9NVz1e3YT2w",
+      "niconico": "https://www.nicovideo.jp/watch/sm46694343",
+      "piapro": "https://piapro.jp/t/yWuV"
+    }
+  },
+  {
+    "slug": "iranaitekusucha",
+    "title": "いらないテクスチャ",
+    "releasedAt": "2026-07-24",
+    "singer": "宮舞モカ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=XuXeY6cXBD8"
+    }
+  },
+  {
+    "slug": "happiiendobibouroku",
+    "title": "ハッピーエンド備忘録",
+    "releasedAt": "2026-04-24",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=HNZk1teFLvg"
+    }
+  },
+  {
+    "slug": "jipusofira",
+    "title": "ジプソフィラ",
+    "releasedAt": "2026-03-27",
+    "singer": "雨衣",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=NpFbrZHyuwk"
+    }
+  },
+  {
+    "slug": "yokou",
+    "title": "余光",
+    "releasedAt": "2026-03-06",
+    "singer": "宮舞モカ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=hSLM-vljjpw"
+    }
+  },
+  {
+    "slug": "saienshite",
+    "title": "再演して",
+    "releasedAt": "2026-02-23",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=XHZHAx6w5nY"
+    }
+  },
+  {
+    "slug": "kyuuroutoyukito",
+    "title": "旧臘と雪と",
+    "releasedAt": "2026-01-09",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=EXEPuVKh_Cg"
+    }
+  },
+  {
+    "slug": "aiirodenpa",
+    "title": "藍色電波",
+    "releasedAt": "2025-10-24",
+    "singer": "雨衣",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=h9QCJ3VBJ_E"
+    }
+  },
+  {
+    "slug": "sennichikou",
+    "title": "センニチコウ",
+    "releasedAt": "2025-09-22",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=K6vLEishtYo"
+    }
+  },
+  {
+    "slug": "chouaitokenka",
+    "title": "寵愛と献花",
+    "releasedAt": "2025-08-29",
+    "singer": "初音ミク・宮舞モカ・雨衣・ナースロボ＿タイプT",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=1DYn_y9fnro"
+    }
+  },
+  {
+    "slug": "raberu",
+    "title": "ラベル",
+    "releasedAt": "2025-08-08",
+    "singer": "宮舞モカ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=1sdCcpjoy9M"
+    }
+  },
+  {
+    "slug": "koukainisakuririope",
+    "title": "後悔に咲くリリオペ",
+    "releasedAt": "2025-07-04",
+    "singer": "初音ミク・宮舞モカ",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=W_0cYr2Jzpg"
+    }
+  },
+  {
+    "slug": "egakusokuseki",
+    "title": "描く足跡",
+    "releasedAt": "2025-06-20",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=43r25iJQ-qY"
+    }
+  },
+  {
+    "slug": "ametomaipeesusan",
+    "title": "雨とマイペースさん",
+    "releasedAt": "2025-05-30",
+    "singer": "雨衣",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=hVyBqA2J1nI"
+    }
+  },
+  {
+    "slug": "chiisaikyozetsu",
+    "title": "ちいさい拒絶",
+    "releasedAt": "2025-05-16",
+    "singer": "宮舞モカ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=twlMRTTIeso"
+    }
+  },
+  {
+    "slug": "sekaikannitsutsumarete",
+    "title": "世界観に包まれて",
+    "releasedAt": "2025-03-14",
+    "singer": "",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=pEZjT4WTvr0"
+    }
+  },
+  {
+    "slug": "peeji",
+    "title": "ページ",
+    "releasedAt": "2025-03-07",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=jTKjf3TofcU"
+    }
+  },
+  {
+    "slug": "wings",
+    "title": "WINGS",
+    "releasedAt": "2025-02-28",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=pmF1EB40vp4"
+    }
+  },
+  {
+    "slug": "mugen",
+    "title": "夢現",
+    "releasedAt": "2025-02-23",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=eA699bVgUys"
+    }
+  },
+  {
+    "slug": "homeosutashisu",
+    "title": "ホメオスタシス",
+    "releasedAt": "2024-11-22",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=lWAIkmH0f9s"
+    }
+  },
+  {
+    "slug": "byoumei",
+    "title": "病名",
+    "releasedAt": "2024-10-25",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=DgAnRcATDSk"
+    }
+  },
+  {
+    "slug": "soshitesaigoninokorunowa",
+    "title": "そして最後に残るのは",
+    "releasedAt": "2024-09-28",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=zYIYzpoph5A"
+    }
+  },
+  {
+    "slug": "sonnahibini",
+    "title": "そんな日々に",
+    "releasedAt": "2024-09-15",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=p2WMYdW4bZQ"
+    }
+  },
+  {
+    "slug": "sonokansei",
+    "title": "その感性",
+    "releasedAt": "2024-09-06",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=iBq_8t09EUU"
+    }
+  },
+  {
+    "slug": "chittahanabitosonohonne",
+    "title": "散った花火とその本音",
+    "releasedAt": "2024-08-21",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=PiRhBnGDOhQ"
+    }
+  },
+  {
+    "slug": "natsuirokiminoiro",
+    "title": "夏色、君の色",
+    "releasedAt": "2024-08-05",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=jDBGcCnd4f8"
+    }
+  },
+  {
+    "slug": "rikorisu",
+    "title": "リコリス",
+    "releasedAt": "2024-06-29",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=XdCl7yiTgoU"
+    }
+  },
+  {
+    "slug": "karafurutorigaa",
+    "title": "カラフルトリガー",
+    "releasedAt": "2024-06-08",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=4pDpeRrrABA"
+    }
+  },
+  {
+    "slug": "haitamoudoku",
+    "title": "吐いた猛毒",
+    "releasedAt": "2024-05-25",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=DqsChsJvHac"
+    }
+  },
+  {
+    "slug": "rikorekushon",
+    "title": "リコレクション",
+    "releasedAt": "2024-04-20",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=3wdylUiLKuM"
+    }
+  },
+  {
+    "slug": "ienai",
+    "title": "いえない",
+    "releasedAt": "2024-03-23",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=s67k7pPRsLU"
+    }
+  },
+  {
+    "slug": "shabon",
+    "title": "シャボン",
+    "releasedAt": "2024-03-01",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=1cSh2WVxE3U"
+    }
+  },
+  {
+    "slug": "daunaarein",
+    "title": "ダウナーレイン",
+    "releasedAt": "2023-11-05",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=mCKit1oE5_k"
+    }
+  },
+  {
+    "slug": "untitled",
+    "title": "",
+    "releasedAt": "2023-11-05",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=MtYYhi6c2-4"
+    }
+  }
+]

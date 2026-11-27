@@ -3,7 +3,7 @@ import BaseLayout from "#/layouts/BaseLayout.astro";
 import Reveal from "#/components/Reveal.astro";
 import SectionHeading from "#/components/SectionHeading.astro";
 import SongCard from "#/components/SongCard.astro";
-import { songs } from "#/models/songs";
+import { latestSongs } from "#/models/songs";
 import { sortedNews } from "#/models/news";
 ---
 
@@ -80,7 +80,7 @@ import { sortedNews } from "#/models/news";
     <Reveal>
       {/* ソングカード */}
       <div class="mt-8 flex flex-col gap-8">
-        {songs.map((song) => <SongCard song={song} />)}
+        {latestSongs.map((song) => <SongCard song={song} />)}
       </div>
     </Reveal>
   </main>
