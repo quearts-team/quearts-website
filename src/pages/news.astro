@@ -11,10 +11,9 @@ import NewsList from "#/components/news/NewsList.astro";
       <hr class="rule-line mt-8" />
     </Reveal>
 
+    {/* Reveal は NewsList の中で1件ずつかける（一覧全体を包むと長すぎて threshold に届かない） */}
     <div class="mt-4">
-      <Reveal>
-        <NewsList />
-      </Reveal>
+      <NewsList />
     </div>
   </main>
 </BaseLayout>

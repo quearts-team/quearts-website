@@ -1,40 +1,28 @@
 import type { ArtWorkUrl } from "./songs"
-import { linksOf } from "#/lib/linksOf"
+import newsData from "#/data/news.json"
+
+// ニュースの追加は src/data/news.json に書いてください
 
 export type News = {
-  slug: string // URL で使う（/news/ripuru）
+  slug: string // 曲の slug と同じにする
   category: 'music' | 'info'
   title: string
-  releasedAt: string
+  releasedAt: string // YYYY-MM-DD
   links?: ArtWorkUrl
 }
 
-const news: News[] = [
-  {
-    slug: 'ripuru',
-    category: 'music',
-    title: '「リプル」を公開しました',
-    releasedAt: '2026-09-24',
-    links: linksOf('ripuru')
-  },
-  {
-    slug: 'sutarinoyamai',
-    category: 'music',
-    title: '「廃りの病」を公開しました',
-    releasedAt: '2026-09-18',
-    links: linksOf('sutarinoyamai')
-  },
-  {
-    slug: 'tokeru',
-    category: 'music',
-    title: '「とける」を公開しました',
-    releasedAt: '2026-08-20',
-    links: linksOf('tokeru')
-  },
-]
+// JSON から読むと category はただの string になるので、決まった値か確かめる
+const toCategory = (value: string): News['category'] => {
+  if (value === 'music' || value === 'info') return value
+  throw new Error(`news.json: unknown category "${value}"`)
+}
+
+const news: News[] = newsData.map((item) => ({
+  ...item,
+  category: toCategory(item.category),
+}))
 
 // 新しい順に並べる
-export const sortedNews = news.sort((a, b) =>
+export const sortedNews = [...news].sort((a, b) =>
   b.releasedAt.localeCompare(a.releasedAt),
 )
-

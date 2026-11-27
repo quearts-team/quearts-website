@@ -2,6 +2,7 @@
 import { formatDate } from "#/lib/format";
 import { getSource } from "#/lib/getSource";
 import { sortedNews } from "#/models/news";
+import Reveal from "#/components/Reveal.astro";
 
 const NEW_DAYS = 7;
 const now = Date.now();
@@ -12,7 +13,9 @@ const isNew = (iso: string) =>
 <ul class="m-0 mx-auto max-w-[880px] list-none border-b border-(--rule) p-0">
   {sortedNews.map((item) => {
     return (
-      <li class="border-b border-(--rule)">
+      <li>
+        {/* 1件ずつふわっと出す。線も一緒に出すため、border は Reveal 側に付ける */}
+        <Reveal class="border-b border-(--rule)">
         <a
           href={`${getSource(item).link}`}
           class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-2 py-6.5 text-(--ink) no-underline transition-colors hover:bg-(--paper-sub) focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-(--ink) motion-reduce:transition-none"
@@ -44,6 +47,7 @@ const isNew = (iso: string) =>
             {`${getSource(item).media} →`}
           </span>
         </a>
+        </Reveal>
       </li>
     );
   })}
