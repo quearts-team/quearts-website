@@ -1,5 +1,4 @@
 ---
-import ThemeToggle from "./ThemeToggle";
 import { isActivePath } from "#/lib/nav";
 
 const navItems = [
@@ -15,9 +14,7 @@ const pathname = Astro.url.pathname;
   data-site-header
   class="sticky top-0 z-50 border-b border-transparent bg-[var(--paper)]/90 backdrop-blur-sm transition-[border-color] [&[data-scrolled]]:border-(--rule)"
 >
-  <nav
-    class="page-wrap flex flex-wrap items-center gap-x-6 gap-y-3 px-4 py-4 sm:px-6"
-  >
+  <nav class="page-wrap flex flex-wrap items-center gap-x-6 gap-y-3 px-4 py-4 sm:px-6">
     <a
       href="/"
       class="text-sm font-bold tracking-[0.32em] text-[var(--ink)] no-underline"
@@ -25,27 +22,19 @@ const pathname = Astro.url.pathname;
       Quearts
     </a>
 
-    <div
-      class="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 text-sm font-medium sm:order-none sm:w-auto"
-    >
-      {
-        navItems.map((item) => {
-          const active = isActivePath(pathname, item.href);
-          return (
-            <a
-              href={item.href}
-              class:list={["nav-link", active && "is-active"]}
-              aria-current={active ? "page" : undefined}
-            >
-              {item.label}
-            </a>
-          );
-        })
-      }
-    </div>
-
-    <div class="ml-auto flex items-center">
-      <ThemeToggle client:load transition:persist="theme-toggle" />
+    <div class="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 text-sm font-medium sm:order-none sm:w-auto">
+      {navItems.map((item) => {
+        const active = isActivePath(pathname, item.href);
+        return (
+          <a
+            href={item.href}
+            class:list={["nav-link", active && "is-active"]}
+            aria-current={active ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        );
+      })}
     </div>
   </nav>
 </header>
