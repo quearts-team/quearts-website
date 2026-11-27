@@ -49,9 +49,23 @@ import { latestNews } from "#/models/news";
       <Reveal>
         <ul class="m-0 list-none p-0">
           {latestNews.map((newsItem) => (
-            <li class="flex flex-col gap-1 border-b border-[var(--rule)] py-5 sm:flex-row sm:items-baseline sm:gap-6">
-              <span class="kicker shrink-0">{newsItem.releasedAt}</span>
-              <span class="text-sm">{newsItem.title}</span>
+            <li class="border-b border-[var(--rule)]">
+              {/* 1件ずつリンクにする。右端にリンク先（Youtube / note など）を出す */}
+              <a
+                href={newsItem.url}
+                class="group flex items-center gap-4 py-5 text-(--ink) no-underline"
+              >
+                <span class="flex min-w-0 flex-1 flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-6">
+                  <span class="kicker shrink-0">{newsItem.releasedAt}</span>
+                  <span class="text-sm">{newsItem.title}</span>
+                </span>
+                <span
+                  aria-hidden="true"
+                  class="text-base text-(--ink-soft) transition-transform group-hover:translate-x-1 group-hover:text-(--ink) motion-reduce:transition-none"
+                >
+                  {`${newsItem.media} →`}
+                </span>
+              </a>
             </li>
           ))}
         </ul>
