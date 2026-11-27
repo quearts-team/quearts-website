@@ -1,6 +1,5 @@
 ---
 import { formatDate } from "#/lib/format";
-import { getSource } from "#/lib/getSource";
 import { sortedNews } from "#/models/news";
 import Reveal from "#/components/Reveal.astro";
 
@@ -17,7 +16,7 @@ const isNew = (iso: string) =>
         {/* 1件ずつふわっと出す。線も一緒に出すため、border は Reveal 側に付ける */}
         <Reveal class="border-b border-(--rule)">
         <a
-          href={`${getSource(item).link}`}
+          href={item.url}
           class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-2 py-6.5 text-(--ink) no-underline transition-colors hover:bg-(--paper-sub) focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-(--ink) motion-reduce:transition-none"
         >
           <span class="min-w-0">
@@ -44,7 +43,7 @@ const isNew = (iso: string) =>
             aria-hidden="true"
             class="text-base text-(--ink-soft) transition-transform group-hover:translate-x-1 group-hover:text-(--ink) motion-reduce:transition-none"
           >
-            {`${getSource(item).media} →`}
+            {`${item.media} →`}
           </span>
         </a>
         </Reveal>

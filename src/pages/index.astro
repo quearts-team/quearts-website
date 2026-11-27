@@ -4,7 +4,7 @@ import Reveal from "#/components/Reveal.astro";
 import SectionHeading from "#/components/SectionHeading.astro";
 import SongCard from "#/components/SongCard.astro";
 import { latestSongs } from "#/models/songs";
-import { sortedNews } from "#/models/news";
+import { latestNews } from "#/models/news";
 ---
 
 <BaseLayout>
@@ -15,10 +15,7 @@ import { sortedNews } from "#/models/news";
       alt="quearts-backimage"
       class="h-full w-full object-cover"
     />
-    <div
-      class="absolute inset-0 bg-linear-to-b from-transparent from-40% to-(--paper)"
-    >
-    </div>
+    <div class="absolute inset-0 bg-linear-to-b from-transparent from-40% to-(--paper)"></div>
   </div>
 
   <main class="page-wrap px-4 pb-24 sm:px-6">
@@ -38,14 +35,6 @@ import { sortedNews } from "#/models/news";
           <p class="kicker m-0">VOCALOID PRODUCER</p>
           <h1 class="display text-[clamp(2.6rem,7vw,4.4rem)]">Quearts</h1>
         </div>
-        <!-- <div class="border w-px h-[80%]"></div> -->
-        <div class="flex justify-center items-center">
-          <p
-            class="mt-6 max-w-[36em] text-center text-sm leading-[2.1] text-(--ink-soft)"
-          >
-            活動内容をこちらに記載する（もしくはこの欄ごとなしにする）
-          </p>
-        </div>
       </div>
     </section>
     {/* ニュースリスト */}
@@ -59,14 +48,12 @@ import { sortedNews } from "#/models/news";
       </Reveal>
       <Reveal>
         <ul class="m-0 list-none p-0">
-          {
-            sortedNews.map((newsItem) => (
-              <li class="flex flex-col gap-1 border-b border-[var(--rule)] py-5 sm:flex-row sm:items-baseline sm:gap-6">
-                <span class="kicker shrink-0">{newsItem.releasedAt}</span>
-                <span class="text-sm">{newsItem.title}</span>
-              </li>
-            ))
-          }
+          {latestNews.map((newsItem) => (
+            <li class="flex flex-col gap-1 border-b border-[var(--rule)] py-5 sm:flex-row sm:items-baseline sm:gap-6">
+              <span class="kicker shrink-0">{newsItem.releasedAt}</span>
+              <span class="text-sm">{newsItem.title}</span>
+            </li>
+          ))}
         </ul>
       </Reveal>
     </div>
@@ -80,7 +67,9 @@ import { sortedNews } from "#/models/news";
     <Reveal>
       {/* ソングカード */}
       <div class="mt-8 flex flex-col gap-8">
-        {latestSongs.map((song) => <SongCard song={song} />)}
+        {latestSongs.map((song) => (
+          <SongCard song={song} />
+        ))}
       </div>
     </Reveal>
   </main>

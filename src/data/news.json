@@ -1,503 +1,626 @@
 [
   {
+    "slug": "n7cac3f34b33b",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-26",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n7cac3f34b33b"
+  },
+  {
+    "slug": "n8c761943e83a",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-25",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n8c761943e83a"
+  },
+  {
     "slug": "yasousekai",
     "category": "music",
     "title": "「夜想世界」を公開しました",
     "releasedAt": "2026-11-24",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=Jrc2c2hKEWA"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=Jrc2c2hKEWA"
+  },
+  {
+    "slug": "n7c12ec626c31",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-24",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n7c12ec626c31"
+  },
+  {
+    "slug": "n05b7d81c12e3",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-23",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n05b7d81c12e3"
+  },
+  {
+    "slug": "n5e31a4cf8aeb",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-22",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n5e31a4cf8aeb"
+  },
+  {
+    "slug": "n08bd44c9c854",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-21",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n08bd44c9c854"
+  },
+  {
+    "slug": "n488e4cfb4b28",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-20",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n488e4cfb4b28"
+  },
+  {
+    "slug": "n75105ddeb9f0",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-19",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n75105ddeb9f0"
+  },
+  {
+    "slug": "ndeb34da79f24",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-18",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/ndeb34da79f24"
+  },
+  {
+    "slug": "n2227ef22f52f",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-17",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n2227ef22f52f"
+  },
+  {
+    "slug": "n11b53571f46b",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-16",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n11b53571f46b"
+  },
+  {
+    "slug": "n9dcc6945b831",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-15",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n9dcc6945b831"
+  },
+  {
+    "slug": "ndf0fe47b7007",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-14",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/ndf0fe47b7007"
   },
   {
     "slug": "hanawosoeteyo",
     "category": "music",
     "title": "「花をそえてよ」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=AZp_EGCbvas"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=AZp_EGCbvas"
   },
   {
     "slug": "oogasuta",
     "category": "music",
     "title": "「オーガスタ」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=A4jDHcxBs5Q"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=A4jDHcxBs5Q"
   },
   {
     "slug": "shinkyou",
     "category": "music",
     "title": "「深響」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=j1geHH_25xk"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=j1geHH_25xk"
   },
   {
     "slug": "hidamaritoyohaku",
     "category": "music",
     "title": "「陽だまりと余白」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=XuSOCi5Y87g",
-      "niconico": "https://www.nicovideo.jp/watch/sm47040455"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=XuSOCi5Y87g"
   },
   {
     "slug": "watashinonoizu",
     "category": "music",
     "title": "「わたしのノイズ」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=SLlTeeBe3WQ"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=SLlTeeBe3WQ"
   },
   {
     "slug": "kagedokeiwatomaranai",
     "category": "music",
     "title": "「影時計は止まらない」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=MKPU-umpICE"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=MKPU-umpICE"
   },
   {
     "slug": "shinku",
     "category": "music",
     "title": "「シンク」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=364XGbmY1qw"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=364XGbmY1qw"
   },
   {
     "slug": "majinainouta",
     "category": "music",
     "title": "「まじないのうた」を公開しました",
     "releasedAt": "2026-11-13",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=EI0zVbKUfuM"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=EI0zVbKUfuM"
+  },
+  {
+    "slug": "nff4179d484cd",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-13",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nff4179d484cd"
+  },
+  {
+    "slug": "nc0553e3f9fb1",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-12",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nc0553e3f9fb1"
+  },
+  {
+    "slug": "n4a7e11d3ecda",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-11",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n4a7e11d3ecda"
+  },
+  {
+    "slug": "ndd09f3a54daf",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-10",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/ndd09f3a54daf"
+  },
+  {
+    "slug": "nf00cd7c1cf22",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-09",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nf00cd7c1cf22"
+  },
+  {
+    "slug": "n8f706dff5529",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-08",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n8f706dff5529"
+  },
+  {
+    "slug": "n6e39dc9f1df1",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-07",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n6e39dc9f1df1"
+  },
+  {
+    "slug": "n3bc3e003db97",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-06",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n3bc3e003db97"
+  },
+  {
+    "slug": "nfea990a2b633",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-05",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nfea990a2b633"
+  },
+  {
+    "slug": "na78b7254dd82",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-04",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/na78b7254dd82"
+  },
+  {
+    "slug": "n34ef8594e207",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-03",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n34ef8594e207"
+  },
+  {
+    "slug": "naad5f18e2b2d",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-02",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/naad5f18e2b2d"
+  },
+  {
+    "slug": "nc2b9ec5f7437",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-11-01",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nc2b9ec5f7437"
+  },
+  {
+    "slug": "n75a3898dc548",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-10-31",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n75a3898dc548"
+  },
+  {
+    "slug": "nbbda1ce329d7",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-10-30",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nbbda1ce329d7"
+  },
+  {
+    "slug": "n1e23a1effaeb",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2026-10-29",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n1e23a1effaeb"
   },
   {
     "slug": "hitohira",
     "category": "music",
     "title": "「ひとひら」を公開しました",
     "releasedAt": "2026-10-23",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=DbVIVFZRGOk",
-      "niconico": "https://www.nicovideo.jp/watch/sm46951714",
-      "piapro": "https://piapro.jp/t/qbmm"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=DbVIVFZRGOk"
   },
   {
     "slug": "midnightlog",
     "category": "music",
     "title": "「Midnight Log」を公開しました",
     "releasedAt": "2026-10-12",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=rzZJBRnwS8A"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=rzZJBRnwS8A"
   },
   {
     "slug": "biribirixnow",
     "category": "music",
     "title": "「ビリビリ× NOW」を公開しました",
     "releasedAt": "2026-09-26",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=jCwdqqYRGCA",
-      "piapro": "https://piapro.jp/t/pDvX"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=jCwdqqYRGCA"
   },
   {
     "slug": "ripuru",
     "category": "music",
     "title": "「リプル」を公開しました",
     "releasedAt": "2026-09-24",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=8Btgmcf-ktY",
-      "piapro": "https://piapro.jp/t/gIzw"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=8Btgmcf-ktY"
   },
   {
     "slug": "sutarinoyamai",
     "category": "music",
     "title": "「廃りの病」を公開しました",
     "releasedAt": "2026-09-18",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=IEN00uTCRBg",
-      "niconico": "https://www.nicovideo.jp/watch/sm46814719",
-      "piapro": "https://piapro.jp/t/ecXC"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=IEN00uTCRBg"
   },
   {
     "slug": "tokeru",
     "category": "music",
     "title": "「とける」を公開しました",
     "releasedAt": "2026-08-20",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=9NVz1e3YT2w",
-      "niconico": "https://www.nicovideo.jp/watch/sm46694343",
-      "piapro": "https://piapro.jp/t/yWuV"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=9NVz1e3YT2w"
   },
   {
     "slug": "iranaitekusucha",
     "category": "music",
     "title": "「いらないテクスチャ」を公開しました",
     "releasedAt": "2026-07-24",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=XuXeY6cXBD8",
-      "niconico": "https://www.nicovideo.jp/watch/sm46585148",
-      "piapro": "https://piapro.jp/t/eJbE"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=XuXeY6cXBD8"
   },
   {
     "slug": "happiiendobibouroku",
     "category": "music",
     "title": "「ハッピーエンド備忘録」を公開しました",
     "releasedAt": "2026-04-24",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=HNZk1teFLvg",
-      "niconico": "https://www.nicovideo.jp/watch/sm46220958",
-      "piapro": "https://piapro.jp/t/xlKq"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=HNZk1teFLvg"
   },
   {
     "slug": "jipusofira",
     "category": "music",
     "title": "「ジプソフィラ」を公開しました",
     "releasedAt": "2026-03-27",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=NpFbrZHyuwk",
-      "niconico": "https://www.nicovideo.jp/watch/sm46102450",
-      "piapro": "https://piapro.jp/t/bWnl"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=NpFbrZHyuwk"
   },
   {
     "slug": "yokou",
     "category": "music",
     "title": "「余光」を公開しました",
     "releasedAt": "2026-03-06",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=hSLM-vljjpw",
-      "niconico": "https://www.nicovideo.jp/watch/sm46031320",
-      "piapro": "https://piapro.jp/t/KTFE"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=hSLM-vljjpw"
   },
   {
     "slug": "saienshite",
     "category": "music",
     "title": "「再演して」を公開しました",
     "releasedAt": "2026-02-23",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=XHZHAx6w5nY",
-      "niconico": "https://www.nicovideo.jp/watch/sm45960658",
-      "piapro": "https://piapro.jp/t/Xuoj"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=XHZHAx6w5nY"
   },
   {
     "slug": "kyuuroutoyukito",
     "category": "music",
     "title": "「旧臘と雪と」を公開しました",
     "releasedAt": "2026-01-09",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=EXEPuVKh_Cg",
-      "niconico": "https://www.nicovideo.jp/watch/sm45818196",
-      "piapro": "https://piapro.jp/t/48AV"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=EXEPuVKh_Cg"
   },
   {
     "slug": "aiirodenpa",
     "category": "music",
     "title": "「藍色電波」を公開しました",
     "releasedAt": "2025-10-24",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=h9QCJ3VBJ_E",
-      "niconico": "https://www.nicovideo.jp/watch/sm45550311",
-      "piapro": "https://piapro.jp/t/7HYI"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=h9QCJ3VBJ_E"
   },
   {
     "slug": "sennichikou",
     "category": "music",
     "title": "「センニチコウ」を公開しました",
     "releasedAt": "2025-09-22",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=K6vLEishtYo",
-      "niconico": "https://www.nicovideo.jp/watch/sm45431196",
-      "piapro": "https://piapro.jp/t/Yz_q"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=K6vLEishtYo"
   },
   {
     "slug": "chouaitokenka",
     "category": "music",
     "title": "「寵愛と献花」を公開しました",
     "releasedAt": "2025-08-29",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=1DYn_y9fnro",
-      "niconico": "https://www.nicovideo.jp/watch/sm45256592",
-      "piapro": "https://piapro.jp/t/AQPZ"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=1DYn_y9fnro"
   },
   {
     "slug": "raberu",
     "category": "music",
     "title": "「ラベル」を公開しました",
     "releasedAt": "2025-08-08",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=1sdCcpjoy9M",
-      "niconico": "https://www.nicovideo.jp/watch/sm45256542",
-      "piapro": "https://piapro.jp/t/l5G2"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=1sdCcpjoy9M"
   },
   {
     "slug": "koukainisakuririope",
     "category": "music",
     "title": "「後悔に咲くリリオペ」を公開しました",
     "releasedAt": "2025-07-04",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=W_0cYr2Jzpg",
-      "niconico": "https://www.nicovideo.jp/watch/sm45152549",
-      "piapro": "https://piapro.jp/t/6pdX"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=W_0cYr2Jzpg"
   },
   {
     "slug": "egakusokuseki",
     "category": "music",
     "title": "「描く足跡」を公開しました",
     "releasedAt": "2025-06-20",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=43r25iJQ-qY",
-      "niconico": "https://www.nicovideo.jp/watch/sm45105965",
-      "piapro": "https://piapro.jp/t/Cm1P"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=43r25iJQ-qY"
+  },
+  {
+    "slug": "n1e53729bee26",
+    "category": "note",
+    "title": "noteを投稿しました",
+    "releasedAt": "2025-06-20",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/n1e53729bee26"
   },
   {
     "slug": "ametomaipeesusan",
     "category": "music",
     "title": "「雨とマイペースさん」を公開しました",
     "releasedAt": "2025-05-30",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=hVyBqA2J1nI",
-      "niconico": "https://www.nicovideo.jp/watch/sm45036866",
-      "piapro": "https://piapro.jp/t/3J_h"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=hVyBqA2J1nI"
   },
   {
     "slug": "chiisaikyozetsu",
     "category": "music",
     "title": "「ちいさい拒絶」を公開しました",
     "releasedAt": "2025-05-16",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=twlMRTTIeso",
-      "niconico": "https://www.nicovideo.jp/watch/sm44989321",
-      "piapro": "https://piapro.jp/t/aNOB"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=twlMRTTIeso"
   },
   {
     "slug": "sekaikannitsutsumarete",
     "category": "music",
     "title": "「世界観に包まれて」を公開しました",
     "releasedAt": "2025-03-14",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=pEZjT4WTvr0",
-      "piapro": "https://piapro.jp/t/HfYD"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=pEZjT4WTvr0"
   },
   {
     "slug": "peeji",
     "category": "music",
     "title": "「ページ」を公開しました",
     "releasedAt": "2025-03-07",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=jTKjf3TofcU",
-      "piapro": "https://piapro.jp/t/90BU"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=jTKjf3TofcU"
   },
   {
     "slug": "wings",
     "category": "music",
     "title": "「WINGS」を公開しました",
     "releasedAt": "2025-02-28",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=pmF1EB40vp4",
-      "niconico": "https://www.nicovideo.jp/watch/sm44663906",
-      "piapro": "https://piapro.jp/t/9kRT"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=pmF1EB40vp4"
   },
   {
     "slug": "mugen",
     "category": "music",
     "title": "「夢現」を公開しました",
     "releasedAt": "2025-02-23",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=eA699bVgUys",
-      "piapro": "https://piapro.jp/t/7_x2"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=eA699bVgUys"
   },
   {
     "slug": "homeosutashisu",
     "category": "music",
     "title": "「ホメオスタシス」を公開しました",
     "releasedAt": "2024-11-22",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=lWAIkmH0f9s",
-      "niconico": "https://www.nicovideo.jp/watch/sm44350555",
-      "piapro": "https://piapro.jp/t/MzEa"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=lWAIkmH0f9s"
   },
   {
     "slug": "byoumei",
     "category": "music",
     "title": "「病名」を公開しました",
     "releasedAt": "2024-10-25",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=DgAnRcATDSk",
-      "niconico": "https://www.nicovideo.jp/watch/sm44252011",
-      "piapro": "https://piapro.jp/t/x8fg"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=DgAnRcATDSk"
   },
   {
     "slug": "soshitesaigoninokorunowa",
     "category": "music",
     "title": "「そして最後に残るのは」を公開しました",
     "releasedAt": "2024-09-28",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=zYIYzpoph5A",
-      "niconico": "https://www.nicovideo.jp/watch/sm44155190",
-      "piapro": "https://piapro.jp/t/lvi0"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=zYIYzpoph5A"
   },
   {
     "slug": "sonnahibini",
     "category": "music",
     "title": "「そんな日々に」を公開しました",
     "releasedAt": "2024-09-15",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=p2WMYdW4bZQ",
-      "niconico": "https://www.nicovideo.jp/watch/sm44107200",
-      "piapro": "https://piapro.jp/t/ySb7"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=p2WMYdW4bZQ"
   },
   {
     "slug": "sonokansei",
     "category": "music",
     "title": "「その感性」を公開しました",
     "releasedAt": "2024-09-06",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=iBq_8t09EUU",
-      "niconico": "https://www.nicovideo.jp/watch/sm44072429",
-      "piapro": "https://piapro.jp/t/_uVK"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=iBq_8t09EUU"
   },
   {
     "slug": "chittahanabitosonohonne",
     "category": "music",
     "title": "「散った花火とその本音」を公開しました",
     "releasedAt": "2024-08-21",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=PiRhBnGDOhQ",
-      "niconico": "https://www.nicovideo.jp/watch/sm44000231",
-      "piapro": "https://piapro.jp/t/Us2G"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=PiRhBnGDOhQ"
   },
   {
     "slug": "natsuirokiminoiro",
     "category": "music",
     "title": "「夏色、君の色」を公開しました",
     "releasedAt": "2024-08-05",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=jDBGcCnd4f8",
-      "niconico": "https://www.nicovideo.jp/watch/sm43889036",
-      "piapro": "https://piapro.jp/t/1tNm"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=jDBGcCnd4f8"
   },
   {
     "slug": "rikorisu",
     "category": "music",
     "title": "「リコリス」を公開しました",
     "releasedAt": "2024-06-29",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=XdCl7yiTgoU",
-      "piapro": "https://piapro.jp/t/_zNK"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=XdCl7yiTgoU"
   },
   {
     "slug": "karafurutorigaa",
     "category": "music",
     "title": "「カラフルトリガー」を公開しました",
     "releasedAt": "2024-06-08",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=4pDpeRrrABA",
-      "niconico": "https://www.nicovideo.jp/watch/sm43881631",
-      "piapro": "https://piapro.jp/t/QmYX"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=4pDpeRrrABA"
   },
   {
     "slug": "haitamoudoku",
     "category": "music",
     "title": "「吐いた猛毒」を公開しました",
     "releasedAt": "2024-05-25",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=DqsChsJvHac",
-      "niconico": "https://www.nicovideo.jp/watch/sm43833353",
-      "piapro": "https://piapro.jp/t/vZno"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=DqsChsJvHac"
   },
   {
     "slug": "rikorekushon",
     "category": "music",
     "title": "「リコレクション」を公開しました",
     "releasedAt": "2024-04-20",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=3wdylUiLKuM",
-      "niconico": "https://www.nicovideo.jp/watch/sm43679633",
-      "piapro": "https://piapro.jp/t/rIjF"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=3wdylUiLKuM"
   },
   {
     "slug": "ienai",
     "category": "music",
     "title": "「いえない」を公開しました",
     "releasedAt": "2024-03-23",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=s67k7pPRsLU",
-      "niconico": "https://www.nicovideo.jp/watch/sm43566030",
-      "piapro": "https://piapro.jp/t/UD2G"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=s67k7pPRsLU"
   },
   {
     "slug": "shabon",
     "category": "music",
     "title": "「シャボン」を公開しました",
     "releasedAt": "2024-03-01",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=1cSh2WVxE3U",
-      "niconico": "https://www.nicovideo.jp/watch/sm43466939",
-      "piapro": "https://piapro.jp/t/_kyA"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=1cSh2WVxE3U"
   },
   {
     "slug": "daunaarein",
     "category": "music",
     "title": "「ダウナーレイン」を公開しました",
     "releasedAt": "2023-11-05",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=mCKit1oE5_k",
-      "niconico": "https://www.nicovideo.jp/watch/so42906703"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=mCKit1oE5_k"
   },
   {
     "slug": "untitled",
     "category": "music",
     "title": "「     」を公開しました",
     "releasedAt": "2023-11-05",
-    "links": {
-      "youtube": "https://www.youtube.com/watch?v=MtYYhi6c2-4",
-      "niconico": "https://www.nicovideo.jp/watch/so42911534"
-    }
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=MtYYhi6c2-4"
   }
 ]
