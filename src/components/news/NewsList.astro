@@ -1,11 +1,12 @@
 ---
-import { formatDate } from '#/lib/format'
-import { sortedNews } from '#/models/news'
+import { formatDate } from "#/lib/format";
+import { getSource } from "#/lib/getSource";
+import { sortedNews } from "#/models/news";
 
-const NEW_DAYS = 7
-const now = Date.now()
+const NEW_DAYS = 7;
+const now = Date.now();
 const isNew = (iso: string) =>
-  (now - new Date(iso).getTime()) / 86_400_000 <= NEW_DAYS
+  (now - new Date(iso).getTime()) / 86_400_000 <= NEW_DAYS;
 ---
 
 <ul class="m-0 mx-auto max-w-[880px] list-none border-b border-(--rule) p-0">
@@ -13,7 +14,7 @@ const isNew = (iso: string) =>
     return (
       <li class="border-b border-(--rule)">
         <a
-          href={`/news/${item.slug}`}
+          href={`${getSource(item).link}`}
           class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-2 py-6.5 text-(--ink) no-underline transition-colors hover:bg-(--paper-sub) focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-(--ink) motion-reduce:transition-none"
         >
           <span class="min-w-0">
@@ -40,10 +41,10 @@ const isNew = (iso: string) =>
             aria-hidden="true"
             class="text-base text-(--ink-soft) transition-transform group-hover:translate-x-1 group-hover:text-(--ink) motion-reduce:transition-none"
           >
-            →
+            {`${getSource(item).media} →`}
           </span>
         </a>
       </li>
-    )
+    );
   })}
 </ul>
