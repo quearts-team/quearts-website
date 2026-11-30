@@ -9,17 +9,65 @@ import SquareSongCard from "#/components/discography/SquareSongCard.astro";
   <main class="page-wrap px-4 py-16 sm:px-6 sm:py-20">
     <Reveal>
       <h1 class="display text-center text-3xl sm:text-5xl">Discography</h1>
+      <button
+        type="button"
+        data-sort="latest"
+        aria-pressed="true"
+        class="py-1 px-6 m-4 border-2 rounded-3xl hover:bg-white hover:text-black aria-pressed:bg-white aria-pressed:text-black"
+      >
+        新着順
+      </button>
+      <button
+        type="button"
+        data-sort="oldest"
+        aria-pressed="false"
+        class="py-1 px-6 border-2 rounded-3xl hover:bg-white hover:text-black aria-pressed:bg-white aria-pressed:text-black"
+      >
+        古い順
+      </button>
       <hr class="rule-line mt-8" />
     </Reveal>
     {/* カード1枚ずつを Reveal にする（一覧全体を包むと、長すぎて threshold に届かない） */}
-    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-7">
-      {
-        songs.map((song) => (
-          <Reveal class="h-full">
-            <SquareSongCard song={song} class="h-full" />
-          </Reveal>
-        ))
-      }
+    {/* songs は songs.ts で新着順に並んでいる。並び替えはブラウザで子要素を逆順にするだけ */}
+    <div
+      id="song-list"
+      data-order="latest"
+      class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-7"
+    >
+      {songs.map((song) => (
+        <Reveal class="h-full">
+          <SquareSongCard song={song} class="h-full" />
+        </Reveal>
+      ))}
     </div>
   </main>
 </BaseLayout>
+
+<script>
+  function setupSort() {
+    const list = document.querySelector<HTMLElement>("#song-list");
+    if (!list) return; // discography 以外のページでは何もしない
+
+    const buttons = document.querySelectorAll<HTMLButtonElement>("[data-sort]");
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const order = button.dataset.sort;
+        if (list.dataset.order === order) return; // すでにその順番なら何もしない
+
+        // 子要素（Reveal で包んだカード）を逆順に入れ直す
+        const cards = [...list.children];
+        list.replaceChildren(...cards.reverse());
+        list.dataset.order = order;
+
+        // 押されたボタンだけ選択中にする
+        buttons.forEach((b) =>
+          b.setAttribute("aria-pressed", String(b === button)),
+        );
+      });
+    });
+  }
+
+  // ClientRouter で遷移すると DOM が入れ替わるので、ページを表示するたびに登録し直す
+  document.addEventListener("astro:page-load", setupSort);
+</script>
