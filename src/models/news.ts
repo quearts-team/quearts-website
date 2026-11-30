@@ -1,9 +1,9 @@
-import newsData from "#/data/news.json"
+import newsData from '#/data/news.json'
 
 // ニュースの追加は src/data/news.json に書いてください
 
 const CATEGORIES = ['music', 'note'] as const
-const MEDIAS = ['Youtube', 'niconico', 'note'] as const
+const MEDIAS = ['Youtube', 'niconico', 'note', 'nodee'] as const
 
 export type News = {
   slug: string // 曲のニュースは曲の slug、note のニュースは記事の ID
@@ -15,9 +15,14 @@ export type News = {
 }
 
 // JSON から読むと category と media はただの string になるので、決まった値か確かめる
-const oneOf = <T extends string>(allowed: readonly T[], value: string, field: string): T => {
+const oneOf = <T extends string>(
+  allowed: readonly T[],
+  value: string,
+  field: string,
+): T => {
   const found = allowed.find((a) => a === value)
-  if (found === undefined) throw new Error(`news.json: unknown ${field} "${value}"`)
+  if (found === undefined)
+    throw new Error(`news.json: unknown ${field} "${value}"`)
   return found
 }
 
