@@ -6,7 +6,7 @@ export const site = {
   // publicly confirmed (note.com bio + the "描く足跡" video description).
   tagline: '音楽が好き。',
   description:
-    'Quearts（クアーツ）は初音ミクなどのボーカロイドで楽曲を投稿するクリエイター。楽曲ひとつひとつに物語を添えて発表している。',
+    'Quearts（クアーツ）は初音ミクなどのボーカロイドで楽曲を投稿するクリエイター。',
   socials: [
     { label: 'YouTube', href: 'https://www.youtube.com/@Quearts_vocaloid' },
     { label: 'X', href: 'https://x.com/QueartsVocaloid' },
