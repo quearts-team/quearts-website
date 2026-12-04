@@ -2,12 +2,14 @@ import newsData from '#/data/news.json'
 
 // ニュースの追加は src/data/news.json に書いてください
 
-const CATEGORIES = ['music', 'note', 'nodee'] as const
+export const CATEGORIES = ['music', 'note', 'nodee'] as const
 const MEDIAS = ['Youtube', 'niconico', 'note', 'nodee'] as const
 
+export type NewsCategory = (typeof CATEGORIES)[number]
+
 export type News = {
-  slug: string // 曲のニュースは曲の slug、note のニュースは記事の ID
-  category: (typeof CATEGORIES)[number]
+  slug: string // 曲のニュースは曲の slug、note / nodee のニュースは記事の ID
+  category: NewsCategory
   title: string
   releasedAt: string // YYYY-MM-DD
   media: (typeof MEDIAS)[number] // リンク先の表示名（一覧の右に出る）

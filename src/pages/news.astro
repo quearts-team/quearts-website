@@ -1,19 +1,25 @@
 ---
 import BaseLayout from "#/layouts/BaseLayout.astro";
 import Reveal from "#/components/Reveal.astro";
-import NewsList from "#/components/news/NewsList.astro";
+import NewsList from "#/components/news/NewsList";
+import { CATEGORIES, sortedNews } from "#/models/news";
 ---
 
 <BaseLayout title="News — Quearts">
   <main class="page-wrap px-4 py-16 sm:px-6 sm:py-20">
     <Reveal>
       <h1 class="display text-3xl sm:text-5xl text-center">News</h1>
-      <hr class="rule-line mt-8" />
     </Reveal>
 
-    {/* Reveal は NewsList の中で1件ずつかける（一覧全体を包むと長すぎて threshold に届かない） */}
-    <div class="mt-4">
-      <NewsList />
+    {/* カテゴリの絞り込みは state を持つので island にする */}
+    {/* 各行の reveal は NewsList の中で付ける。ふわっと出す script は上の Reveal が読み込む */}
+    <div class="mt-8">
+      <NewsList
+        client:load
+        news={sortedNews}
+        categories={CATEGORIES}
+        now={Date.now()}
+      />
     </div>
   </main>
 </BaseLayout>
