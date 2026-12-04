@@ -1,13 +1,5 @@
 [
   {
-    "slug": "u8hsfqvp22g6",
-    "category": "note",
-    "title": "「とける」を配信しました",
-    "releasedAt": "YYYY-MM-DD",
-    "media": "nodee",
-    "url": "https://nodee.net/a/u8hsfqvp22g6"
-  },
-  {
     "slug": "n7cac3f34b33b",
     "category": "note",
     "title": "noteを投稿しました",
@@ -208,6 +200,14 @@
     "url": "https://note.com/quearts_vocaloid/n/n4a7e11d3ecda"
   },
   {
+    "slug": "ngcavzm2jbu3",
+    "category": "note",
+    "title": "「ひとひら」を配信しました",
+    "releasedAt": "2026-11-11",
+    "media": "nodee",
+    "url": "https://nodee.net/a/ngcavzm2jbu3"
+  },
+  {
     "slug": "ndd09f3a54daf",
     "category": "note",
     "title": "noteを投稿しました",
@@ -320,12 +320,36 @@
     "url": "https://www.youtube.com/watch?v=DbVIVFZRGOk"
   },
   {
+    "slug": "vx1x7j4f4t6y",
+    "category": "note",
+    "title": "「廃りの病」を配信しました",
+    "releasedAt": "2026-10-14",
+    "media": "nodee",
+    "url": "https://nodee.net/a/vx1x7j4f4t6y"
+  },
+  {
     "slug": "midnightlog",
     "category": "music",
     "title": "「Midnight Log」を公開しました",
     "releasedAt": "2026-10-12",
     "media": "Youtube",
     "url": "https://www.youtube.com/watch?v=rzZJBRnwS8A"
+  },
+  {
+    "slug": "u8hsfqvp22g6",
+    "category": "note",
+    "title": "「とける」を配信しました",
+    "releasedAt": "2026-09-30",
+    "media": "nodee",
+    "url": "https://nodee.net/a/u8hsfqvp22g6"
+  },
+  {
+    "slug": "zjdejrvbpabb",
+    "category": "note",
+    "title": "「いらないテクスチャ」を配信しました",
+    "releasedAt": "2026-09-30",
+    "media": "nodee",
+    "url": "https://nodee.net/a/zjdejrvbpabb"
   },
   {
     "slug": "biribirixnow",
@@ -368,6 +392,14 @@
     "url": "https://www.youtube.com/watch?v=XuXeY6cXBD8"
   },
   {
+    "slug": "rtusx7cb6b3x",
+    "category": "note",
+    "title": "「ハッピーエンド備忘録」を配信しました",
+    "releasedAt": "2026-05-20",
+    "media": "nodee",
+    "url": "https://nodee.net/a/rtusx7cb6b3x"
+  },
+  {
     "slug": "happiiendobibouroku",
     "category": "music",
     "title": "「ハッピーエンド備忘録」を公開しました",
@@ -376,12 +408,164 @@
     "url": "https://www.youtube.com/watch?v=HNZk1teFLvg"
   },
   {
+    "slug": "y6a2senif216",
+    "category": "note",
+    "title": "「ジプソフィラ」を配信しました",
+    "releasedAt": "2026-04-15",
+    "media": "nodee",
+    "url": "https://nodee.net/a/y6a2senif216"
+  },
+  {
+    "slug": "qrfd085puwz7",
+    "category": "note",
+    "title": "「余光」を配信しました",
+    "releasedAt": "2026-04-08",
+    "media": "nodee",
+    "url": "https://nodee.net/a/qrfd085puwz7"
+  },
+  {
+    "slug": "19tj9c6d52r6",
+    "category": "note",
+    "title": "「ちいさい拒絶」を配信しました",
+    "releasedAt": "2026-04-01",
+    "media": "nodee",
+    "url": "https://nodee.net/a/19tj9c6d52r6"
+  },
+  {
     "slug": "jipusofira",
     "category": "music",
     "title": "「ジプソフィラ」を公開しました",
     "releasedAt": "2026-03-27",
     "media": "Youtube",
     "url": "https://www.youtube.com/watch?v=NpFbrZHyuwk"
+  },
+  {
+    "slug": "mgg4jva0gxn4",
+    "category": "note",
+    "title": "「いえない」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/mgg4jva0gxn4"
+  },
+  {
+    "slug": "grwzpwwnbsmn",
+    "category": "note",
+    "title": "「そして最後に残るのは」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/grwzpwwnbsmn"
+  },
+  {
+    "slug": "qbi8k16sjnei",
+    "category": "note",
+    "title": "「センニチコウ」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/qbi8k16sjnei"
+  },
+  {
+    "slug": "r8q8xajpxtuc",
+    "category": "note",
+    "title": "「ダウナーレイン」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/r8q8xajpxtuc"
+  },
+  {
+    "slug": "pxpubrn9xx5z",
+    "category": "note",
+    "title": "「ホメオスタシス」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/pxpubrn9xx5z"
+  },
+  {
+    "slug": "2ktvpkmn9m8f",
+    "category": "note",
+    "title": "「ラベル」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/2ktvpkmn9m8f"
+  },
+  {
+    "slug": "5zwhf0zrmbe6",
+    "category": "note",
+    "title": "「リコリス」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/5zwhf0zrmbe6"
+  },
+  {
+    "slug": "k2i9aq9ahky5",
+    "category": "note",
+    "title": "「リコレクション」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/k2i9aq9ahky5"
+  },
+  {
+    "slug": "v5idn3b3dhy2",
+    "category": "note",
+    "title": "「吐いた猛毒」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/v5idn3b3dhy2"
+  },
+  {
+    "slug": "xr4c2su01gd3",
+    "category": "note",
+    "title": "「後悔に咲くリリオペ」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/xr4c2su01gd3"
+  },
+  {
+    "slug": "7tyf104hp8b3",
+    "category": "note",
+    "title": "「描く足跡」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/7tyf104hp8b3"
+  },
+  {
+    "slug": "0mdzwtmbw6nq",
+    "category": "note",
+    "title": "「散った花火とその本音」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/0mdzwtmbw6nq"
+  },
+  {
+    "slug": "4rw8m3h0khts",
+    "category": "note",
+    "title": "「旧臘と雪と」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/4rw8m3h0khts"
+  },
+  {
+    "slug": "uuz2505uy0eh",
+    "category": "note",
+    "title": "「病名」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/uuz2505uy0eh"
+  },
+  {
+    "slug": "xvm2wy9e900k",
+    "category": "note",
+    "title": "「藍色電波」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/xvm2wy9e900k"
+  },
+  {
+    "slug": "qtjr5x064g9s",
+    "category": "note",
+    "title": "「雨とマイペースさん」を配信しました",
+    "releasedAt": "2026-03-25",
+    "media": "nodee",
+    "url": "https://nodee.net/a/qtjr5x064g9s"
   },
   {
     "slug": "yokou",
