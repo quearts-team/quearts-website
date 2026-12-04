@@ -2,7 +2,7 @@ import newsData from '#/data/news.json'
 
 // ニュースの追加は src/data/news.json に書いてください
 
-const CATEGORIES = ['music', 'note'] as const
+const CATEGORIES = ['music', 'note', 'nodee'] as const
 const MEDIAS = ['Youtube', 'niconico', 'note', 'nodee'] as const
 
 export type News = {
