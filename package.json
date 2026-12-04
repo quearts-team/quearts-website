@@ -2,6 +2,7 @@
   "name": "quearts-website",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.21.0",
   "imports": {
     "#/*": "./src/*"
   },
@@ -40,13 +41,5 @@
     "oxlint-tsgolint": "^7.0.2004",
     "typescript": "^6.0.2",
     "wrangler": "^4.70.0"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "lightningcss",
-      "sharp",
-      "workerd"
-    ]
   }
 }
