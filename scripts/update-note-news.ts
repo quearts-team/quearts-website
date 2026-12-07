@@ -1,5 +1,5 @@
 // note の RSS を読み、news.json にまだない「本日の初見」の記事を追加する。
-// GitHub Actions（.github/workflows/update-note-news.yml）から毎日実行する。
+// GitHub Actions（.github/workflows/update-data.yml）から毎日実行する。
 // ローカルでも `node scripts/update-note-news.ts` で同じように動く。
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import type { News } from '#/models/news'
