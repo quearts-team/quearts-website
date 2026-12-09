@@ -2,6 +2,7 @@
 import type { Song } from "#/models/songs";
 import SongLinks from "#/components/SongLinks.astro";
 import { cn } from "#/lib/utils";
+import { Image } from "astro:assets";
 
 type Props = {
   song: Song;
@@ -18,10 +19,12 @@ const { song, class: className } = Astro.props;
   )}
 >
   <div class="px-4 pt-4">
-    <img
-      src={`/assets/thumbnails/${song.slug}.png`}
+    <Image
+      src={`https://raw.githubusercontent.com/quearts-team/music-thumbnails/main/${song.slug}.png`}
       alt={song.title}
       class="aspect-video w-full rounded-md object-cover"
+      height="200"
+      width="150"
     />
   </div>
   <h2 class="display m-0 px-4 pt-4 text-2xl text-center sm:text-3xl">

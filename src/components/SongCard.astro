@@ -13,7 +13,7 @@ const { song } = Astro.props;
 <div class="flex flex-col gap-5 sm:flex-row rounded-lg bg-(--paper-sub) shadow-[0_8px_24px_rgba(0,0,0,0.08)] ring-1 ring-(--rule)">
   {/* 音楽画像 */}
   <Image
-    src={`/assets/thumbnails/${song.slug}.png`}
+    src={`https://raw.githubusercontent.com/quearts-team/music-thumbnails/main/${song.slug}.png`}
     alt={song.slug}
     height="200"
     width="150"
