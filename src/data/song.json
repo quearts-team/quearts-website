@@ -1,4 +1,16 @@
 [
+    {
+    "slug": "efemerarusiroppu",
+    "title": "エフェメラル・シロップ",
+    "releasedAt": "2026-12-11",
+    "singer": "初音ミク",
+    "role": "音楽",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=0n8crqsvvAs",
+      "niconico": "https://www.nicovideo.jp/watch/sm47148754",
+      "piapro": "https://piapro.jp/t/PHhQ"
+    }
+  },
   {
     "slug": "yasousekai",
     "title": "夜想世界",
