@@ -1,74 +1,74 @@
-# Quearts Official Site
+## src/data配下のファイル構成
 
-ボカロP「Quearts」のオフィシャルサイト。Astro（静的出力）+ React（island）+ Tailwind CSS で構築し、Cloudflare Workers の静的アセットとしてデプロイする。
+| ファイル      | 内容                                 |
+| ------------- | ------------------------------------ |
+| `news.json`   | note投稿・楽曲配信等のお知らせデータ |
+| `price.json`  | 依頼値段に関する情報                 |
+| `song.json`   | 楽曲情報                             |
+| `status.json` | 現在の受付状況に関する情報           |
 
 ## Queartsさんへ（編集の仕方です）
 
-1. https://github.com/rnxo/quearts-homepage の画面から「.」キーを押す
-2. github workspace上でvscodeを開きます
-3. `Ctrl` + `j`でターミナルを開く
-4. ターミナルで`git pull`コマンドを実行
-5. `pnpm dev`コマンドを実行する
-6. ポートの3000のところに右にある青いリンクを押すとサイトを開ける
-7. 編集してください
-8. 編集が終わったら`Ctrl + C`でサイトのリンクを停止
-9. `git add .`コマンドを実行して 編集内容をgitに覚えさせる
-10. `git commit -m "<メッセージ>"` <メッセージ>の部分で編集内容を書く
-11. `git push`コマンドを実行して編集内容をgithubに送信・反映させる
+1. [こちらのリンクをクリックする](https://github.com/quearts-team/quearts-website/tree/release/src/data)
+2. 編集したいファイルを選択してクリックしてください
+3. 下記の項目の記入例をもとに新規データを追加してください
+4. 編集画面右上にある緑色のボタン`Commit changes`をクリック
+5. コミットメッセージを記入する
+6. コミットを確定させる
+7. サイトのUI画面を確認する
+8. [githubのmainブランチにいく](https://github.com/quearts-team/quearts-website)
+9. 下記の画像のようになっているのなら`Compare & pull request`ボタンをクリック
+10. プルリクエストを承諾し、mainブランチとのマージを確定
 
-### 気軽にサイトの状況を拝見したい場合は、下記URLにてご覧ください
-https://raw.githack.com/rnxo/quearts-homepage/main/demo.html
+### 各ファイルの記入例
 
+#### news.json
 
-## 開発
-
-```bash
-pnpm install
-pnpm dev
+```json
+  {
+    "slug": "yasousekai", //タイトルのローマ字
+    "category": "music", // (楽曲公開、note投稿、楽曲配信) -> (music, note, nodee)
+    "title": "「夜想世界」を公開しました", //ニュースタイトル
+    "releasedAt": "2026-11-24", //YYYY-MM-DD形式で記入
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=Jrc2c2hKEWA"
+  },
 ```
 
-http://localhost:3000 で確認できます。
+#### price.json
 
-## 本番ビルド / デプロイ
-
-```bash
-pnpm build     # astro check（型チェック）→ astro build で dist/ に出力
-pnpm preview   # wrangler dev で dist/ を本番と同じ形で配信して確認
-pnpm deploy    # wrangler deploy を実行
+```json
+  {
+    "serviceId": "all-in-one", //絶対に編集しないこと
+    "label": "一括制作", //依頼内容
+    "description": "作曲・編曲・作詞・MIXすべてを一気通貫で担当します", //詳細
+    "amount": "20000" //依頼料金
+  },
 ```
 
-## 実素材への差し替え方
+#### song.json
 
-このサイトはリリース前提で、実際の楽曲・記事・プロフィールが揃うまでは仮データで動くように作られています。差し替えが必要なのは以下のファイルだけです。
+```json
+  {
+    "slug": "sutarinoyamai", //曲名のローマ字
+    "title": "廃りの病",
+    "releasedAt": "2026-09-18",
+    "singer": "宮舞モカ",
+    "role": "音楽・映像",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=IEN00uTCRBg", //youtubeリンク
+      "niconico": "https://www.nicovideo.jp/watch/sm46814719", // ニコニコのリンク
+      "piapro": "https://piapro.jp/t/ecXC" //ピアプロのリンク
+    }
+  },
+```
 
-| ファイル              | 内容                                                           |
-| --------------------- | -------------------------------------------------------------- |
-| `src/data/site.ts`    | サイト名義・キャッチコピー・SNSリンク                          |
-| `src/models/songs.ts` | 楽曲一覧（タイトル・リリース日・歌唱・担当・各サイトのリンク） |
-| `src/models/news.ts`  | トップページのお知らせ                                         |
-| `src/data/news.ts`    | お知らせ一覧ページ（`/news`）                                  |
-| `src/data/profile.ts` | プロフィール本文・活動年表・使用機材                           |
+#### status.json
 
-Contact ページの料金・受付状況・依頼フォームの URL は `src/models/contact.ts` を編集してください。受付状況は `availability.bookedUntil` に予約が埋まっている最後の月（`YYYY-MM`）を書くと、月ごとの「予約済み / 受付可」表示に反映されます。月の並びは閲覧した日の月から始まります。
-
-「依頼の流れ」の各ステップの詳細は `src/components/contact/flow-item-md/*.mdx` を Markdown で編集してください。
-
-ジャケット画像は `public/assets/songs/` に `<slug>.png`（`songs.ts` の `slug` と同じ名前）で置いてください。
-
-## ページ構成
-
-ページは `src/pages/*.astro`、共通レイアウトは `src/layouts/BaseLayout.astro`。
-
-- `/` — トップページ
-- `/discography` — 楽曲一覧
-- `/news` — お知らせ一覧
-- `/profile` — プロフィール
-- `/contact` — 制作依頼（受付状況・依頼できること・依頼の流れ・料金表・依頼フォーム）
-
-## Linting & Formatting
-
-```bash
-pnpm lint
-pnpm format
-pnpm check
+```json
+{
+  "status": "open", //受付中 -> open, 予約済み -> closed
+  "bookedUntil": "", // YYYY-MM形式で予約ずみになっている月を記入
+  "note": "※ 現在、上記の受付状況になります。受付中と記載されている月は着手可能です。"
+}
 ```
