@@ -18,6 +18,7 @@
 7. サイトのUI画面を確認する
 8. [githubのmainブランチにいく](https://github.com/quearts-team/quearts-website)
 9. 下記の画像のようになっているのなら`Compare & pull request`ボタンをクリック
+   ![alt text](image.png)
 10. プルリクエストを承諾し、mainブランチとのマージを確定
 
 ### 各ファイルの記入例
