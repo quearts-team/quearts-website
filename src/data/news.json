@@ -1,4 +1,12 @@
 [
+    {
+    "slug": "efemerarusiroppu",
+    "category": "music",
+    "title": "「エフェメラル・シロップ」を公開しました",
+    "releasedAt": "2026-12-11", //YYYY-MM-DD形式で記入
+    "media": "Youtube",
+    "url": "https://www.youtube.com/watch?v=0n8crqsvvAs"
+  },
   {
     "slug": "n073fde650a4e",
     "category": "note",
