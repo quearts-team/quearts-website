@@ -1,0 +1,165 @@
+---
+import { prices } from "#/models/contact/price.model";
+import type { PriceRow } from "#/models/contact/price.model";
+import BaseLayout from "#/layouts/BaseLayout.astro";
+import { ArrowRight } from "@lucide/astro";
+import OptionPriceTable from "#/components/new-price/OptionPriceTable.astro";
+
+/*
+  2027年1月からの新料金。serviceId をキーにしているので、price.json の並び順が
+  変わっても、別のサービスの料金と取り違えない。
+  追加料金は変更しないので書かない（sections の unchanged を参照）。
+*/
+const newAmounts: Partial<Record<string, string>> = {
+  "all-in-one": "30000",
+  composition: "15000",
+  lyrics: "10000",
+  arrangement: "15000",
+  mix: "10000",
+  "streaming-bgm": "10000",
+};
+
+const isBasePrice = (row: PriceRow) => /^\d+$/.test(row.amount);
+const formatAmount = (amount: string) =>
+  /^\d+$/.test(amount) ? `￥${amount}〜` : amount;
+
+const sections = [
+  {
+    index: "01",
+    title: "制作料金",
+    kicker: "Service",
+    rows: prices.filter(isBasePrice),
+  },
+];
+---
+
+<BaseLayout
+  title="New Price — Quearts"
+  description="2027年1月1日のご依頼から適用する新しい料金と、現行の料金との比較です。"
+>
+  <main class="page-wrap px-4 py-16 sm:px-6 sm:py-20">
+    <p class="kicker mb-4">Contact / Price</p>
+    <h1 class="display text-3xl sm:text-5xl">New Price</h1>
+    <p class="mt-6 mb-0 max-w-2xl text-sm leading-7 text-(--ink-soft)">
+      2027年1月1日のご依頼より、下記のとおりに料金を改定します。
+    </p>
+    <hr class="rule-line mt-8" />
+
+    <section
+      aria-label="適用期間"
+      class="mt-12 flex flex-col gap-4 sm:flex-row"
+    >
+      <div class="flex flex-1 flex-col gap-2 rounded-[10px] px-7 py-6 ring-1 ring-(--rule)">
+        <p class="kicker m-0">Current</p>
+        <p class="m-0 text-xl font-bold tracking-[0.04em]">
+          2026.12.31 までのお申し込み
+        </p>
+        <p class="m-0 text-[0.8125rem] leading-7 text-(--ink-soft)">
+          現行の料金で承ります。納品が2027年になっても変わりません。
+        </p>
+      </div>
+      <div class="flex flex-1 flex-col gap-2 rounded-[10px] bg-(--paper-sub) px-7 py-6 ring-1 ring-(--accent)/60">
+        <p class="kicker m-0 text-(--accent)">New</p>
+        <p class="m-0 text-xl font-bold tracking-[0.04em]">
+          2027.01.01 ～のお申し込み
+        </p>
+        <p class="m-0 text-[0.8125rem] leading-7 text-(--ink-soft)">
+          新しい料金で承ります。
+        </p>
+      </div>
+    </section>
+
+    {sections.map((section) => (
+      <section class="mt-14 flex flex-col gap-5">
+        <div class="flex items-baseline gap-4">
+          <span class="text-[0.8125rem] font-semibold text-(--ink-soft)">
+            {section.index}
+          </span>
+          <h2 class="m-0 text-[1.375rem] font-bold tracking-[0.04em]">
+            {section.title}
+          </h2>
+        </div>
+        {/* スマホでは表が収まらないことがあるので、横にスクロールさせる */}
+        <div class="overflow-x-auto">
+          <table class="w-full min-w-120 table-fixed border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-(--rule)">
+                <th
+                  scope="col"
+                  class="kicker w-[40%] pr-4 pb-3 text-left font-semibold"
+                >
+                  {section.kicker}
+                </th>
+                <th
+                  scope="col"
+                  class="kicker w-[22%] pb-3 text-right font-semibold"
+                >
+                  old-amount
+                </th>
+                <th scope="col" class="w-[10%] pb-3">
+                  <span class="sr-only">変更</span>
+                </th>
+                <th
+                  scope="col"
+                  class="kicker w-[28%] pb-3 text-left font-semibold text-(--accent)"
+                >
+                  2027.01〜
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {section.rows.map((row) => {
+                const newAmount = newAmounts[row.serviceId];
+                return (
+                  <tr class="border-b border-(--rule)/60 last:border-b-0">
+                    <th scope="row" class="py-4 pr-4 text-left font-bold">
+                      {row.label}
+                    </th>
+                    <td
+                      class:list={[
+                        "py-4 text-right whitespace-nowrap text-(--ink-soft) tabular-nums",
+                      ]}
+                    >
+                      {formatAmount(row.amount)}
+                    </td>
+                    <td class="py-4 text-center text-(--accent)">
+                      <ArrowRight
+                        size={18}
+                        class="inline-block align-middle"
+                        aria-hidden="true"
+                      />
+                    </td>
+                    <td class="py-4 text-left text-lg font-bold whitespace-nowrap tabular-nums">
+                      {newAmount && formatAmount(newAmount)}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))}
+
+    <OptionPriceTable />
+
+    <p class="mt-6 mb-0 text-sm leading-7 text-(--ink-soft)">
+      追加料金の％は、制作料金の合計金額に対する割合です。お支払いは基本PayPalもしくは銀行振込になります。
+    </p>
+
+    <div class="mt-14 flex flex-wrap gap-3">
+      <a
+        href="/contact#request"
+        class="inline-flex min-h-12 items-center rounded-full bg-(--ink) px-7 text-sm font-semibold tracking-[0.04em] text-(--paper) no-underline transition-opacity hover:opacity-80"
+      >
+        依頼フォームへ
+      </a>
+      <a
+        href="/contact"
+        class="inline-flex min-h-12 items-center rounded-full px-7 text-sm font-semibold tracking-[0.04em] text-(--ink) no-underline ring-1 ring-(--rule) transition-opacity hover:opacity-80"
+      >
+        Contact ページに戻る
+      </a>
+    </div>
+  </main>
+</BaseLayout>
