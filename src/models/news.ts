@@ -2,8 +2,8 @@ import newsData from '#/data/news.json'
 
 // ニュースの追加は src/data/news.json に書いてください
 
-export const CATEGORIES = ['music', 'note', 'nodee', 'general'] as const
-const MEDIAS = ['Youtube', 'niconico', 'note', 'nodee'] as const
+export const CATEGORIES = ['music', 'note', 'nodee', 'notice'] as const
+const MEDIAS = ['Youtube', 'niconico', 'note', 'nodee', 'notice'] as const
 
 export type NewsCategory = (typeof CATEGORIES)[number]
 
