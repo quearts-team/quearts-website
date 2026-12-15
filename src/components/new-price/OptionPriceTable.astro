@@ -1,7 +1,6 @@
 ---
 import { prices } from "#/models/contact/price.model";
 import type { PriceRow } from "#/models/contact/price.model";
-import { ArrowRight } from "@lucide/astro";
 
 const isBasePrice = (row: PriceRow) => /^\d+$/.test(row.amount);
 const formatAmount = (amount: string) =>
@@ -56,25 +55,11 @@ const section = {
         {section.rows.map((row) => {
           return (
             <tr class="border-b border-(--rule)/60 last:border-b-0">
-              <th scope="row" class="py-4 pr-4 text-left font-bold">
+              <th scope="row" class="py-4 pr-4 text-lg text-left font-bold">
                 {row.label}
               </th>
-              <td
-                class:list={[
-                  "py-4 text-center whitespace-nowrap text-(--ink-soft) tabular-nums",
-                  !section.unchanged && "line-through",
-                ]}
-              >
+              <td class="py-4 text-lg text-center whitespace-nowrap tabular-nums font-bold">
                 {formatAmount(row.amount)}
-              </td>
-              <td class="py-4 text-center text-(--accent)">
-                {!section.unchanged && (
-                  <ArrowRight
-                    size={18}
-                    class="inline-block align-middle"
-                    aria-hidden="true"
-                  />
-                )}
               </td>
             </tr>
           );

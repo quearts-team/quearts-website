@@ -45,7 +45,7 @@ const section = {
           >
             {section.kicker}
           </th>
-          <th scope="col" class="kicker w-[22%] pb-3 text-right font-semibold">
+          <th scope="col" class="kicker w-[22%] pb-3 text-center font-semibold">
             old-amount
           </th>
           <th scope="col" class="w-[10%] pb-3">
@@ -64,24 +64,20 @@ const section = {
           const newAmount = newAmounts[row.serviceId];
           return (
             <tr class="border-b border-(--rule)/60 last:border-b-0">
-              <th scope="row" class="py-4 pr-4 text-left font-bold">
+              <th scope="row" class="py-4 pr-4 text-left text-lg font-bold">
                 {row.label}
               </th>
-              <td
-                class:list={[
-                  "py-4 text-right whitespace-nowrap text-(--ink-soft) tabular-nums",
-                ]}
-              >
+              <td class="py-4 text-center whitespace-nowrap text-(--ink-soft) tabular-nums line-through">
                 {formatAmount(row.amount)}
               </td>
-              <td class="py-4 text-center text-(--accent)">
+              <td class="py-4 text-left text-(--accent)">
                 <ArrowRight
                   size={18}
                   class="inline-block align-middle"
                   aria-hidden="true"
                 />
               </td>
-              <td class="py-4 text-left text-lg font-bold whitespace-nowrap tabular-nums">
+              <td class="py-4 text-left text-xl font-bold whitespace-nowrap tabular-nums">
                 {newAmount && formatAmount(newAmount)}
               </td>
             </tr>
