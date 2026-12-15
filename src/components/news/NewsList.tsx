@@ -14,6 +14,7 @@ const CATEGORY_LABELS: Record<NewsCategory, string> = {
   music: '楽曲投稿',  
   note: 'note投稿',
   nodee: '楽曲配信',
+  notice: 'お知らせ'
 }
 
 export default function NewsList({ news, categories, now }: NewsListProps) {
