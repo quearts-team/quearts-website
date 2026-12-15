@@ -1,5 +1,21 @@
 [
   {
+    "slug": "change-price",
+    "category": "notice",
+    "title": "来年からの依頼料金改定についてのお知らせ",
+    "releasedAt": "2026-12-16",
+    "media": "notice",
+    "url": "/new-price"
+  },
+  {
+    "slug": "nc1e9b05511c7",
+    "category": "note",
+    "title": "noteを投稿しました(本日の初見)",
+    "releasedAt": "2026-12-15",
+    "media": "note",
+    "url": "https://note.com/quearts_vocaloid/n/nc1e9b05511c7"
+  },
+  {
     "slug": "n84823d8f136f",
     "category": "note",
     "title": "noteを投稿しました(本日の初見)",
