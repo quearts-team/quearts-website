@@ -1,0 +1,44 @@
+---
+import { ArrowRight } from "@lucide/astro";
+---
+
+{/*
+  テーマに関係なく黒いカードにするため、色は変数ではなく固定値で書く。
+  ダークモードはページの背景もほぼ黒なので、他のカードと同じ --paper-sub と枠線で区別する。
+*/}
+<section
+  aria-labelledby="notice-new-price-title"
+  class="mb-8 flex flex-col gap-6 rounded-[10px] bg-[#111111] px-6 py-7 text-[#fafaf8] dark:bg-(--paper-sub) dark:ring-1 dark:ring-(--rule) sm:flex-row sm:items-center sm:gap-10 sm:px-8"
+>
+  <div class="flex min-w-0 flex-1 flex-col gap-2.5">
+    <div class="flex flex-wrap items-center gap-3">
+      <span class="rounded-full border border-[#fafaf8]/40 px-3 py-1 text-[0.6875rem] font-semibold tracking-[0.28em]">
+        NOTICE
+      </span>
+      <time class="text-[0.8125rem] tracking-[0.04em] text-[#fafaf8]/75">
+        2026.12.12
+      </time>
+    </div>
+    <h2
+      id="notice-new-price-title"
+      class="m-0 text-lg leading-normal font-bold tracking-[0.04em] sm:text-[1.375rem]"
+    >
+      2027年1月1日のご依頼より、料金を改定します
+    </h2>
+    <p class="m-0 text-sm leading-6.5 text-[#fafaf8]/75">
+      2026年12月31日までにお申し込みいただいたご依頼は、現行の料金で承ります。
+    </p>
+  </div>
+  {/*
+    data-astro-reload: ClientRouter を通すと hashchange が起きず、料金表のアコーディオン
+    （AccordionItem.tsx）が開かない。ページ内リンクなので、付けても再読み込みにはならない。
+  */}
+  <a
+    href="/new-price"
+    data-astro-reload
+    class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2.5 rounded-full bg-[#fafaf8] px-6 py-3 text-sm font-semibold tracking-[0.04em] text-[#111111] no-underline transition-opacity hover:opacity-80"
+  >
+    新しい料金表を見る
+    <ArrowRight size={16} aria-hidden="true" />
+  </a>
+</section>
