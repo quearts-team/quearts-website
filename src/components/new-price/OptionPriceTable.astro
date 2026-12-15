@@ -1,0 +1,74 @@
+---
+import { prices } from "#/models/contact/price.model";
+import type { PriceRow } from "#/models/contact/price.model";
+
+const isBasePrice = (row: PriceRow) => /^\d+$/.test(row.amount);
+const formatAmount = (amount: string) =>
+  /^\d+$/.test(amount) ? `￥${amount}〜` : amount;
+
+const section = {
+  index: "02",
+  title: "追加料金",
+  kicker: "Option",
+  note: "追加料金は変更ありません。これまでどおりの料金で承ります。",
+  // 料金が変わらない表。現行の金額に打ち消し線を付けず、矢印と新料金の列は空にする。
+  unchanged: true,
+  rows: prices.filter((row) => !isBasePrice(row)),
+};
+---
+
+<section class="mt-14 flex w-full flex-col gap-5">
+  <div class="flex items-baseline gap-4">
+    <span class="text-[0.8125rem] font-semibold text-(--ink-soft)">02</span>
+    <h2 class="m-0 text-[1.375rem] font-bold tracking-[0.04em]">
+      {section.title}
+    </h2>
+  </div>
+  <div class="flex flex-col gap-0">
+    <p class="m-0 text-sm leading-7 text-(--ink-soft)">{section.note}</p>
+    <p class="mb-0 text-sm leading-7 text-(--ink-soft)">
+      追加料金の％は、制作料金の合計金額に対する割合です。お支払いは基本PayPalもしくは銀行振込になります。
+    </p>
+  </div>
+  {/* スマホでは表が収まらないことがあるので、横にスクロールさせる */}
+  <div class="overflow-x-auto">
+    {/*
+      amount 列の中心を、制作料金の表の矢印列の中心（40% + 22% + 10%/2 = 67%）に揃える。
+      40% + 54%/2 = 67% になるように幅を決め、文字は中央揃えにする。
+      table-fixed にして、中身の長さで列幅が変わらないようにしている（new-price.astro の表も同じ）。
+    */}
+    <table class="w-full min-w-120 table-fixed border-collapse text-sm">
+      <thead>
+        <tr class="border-b border-(--rule)">
+          <th
+            scope="col"
+            class="kicker w-[40%] pr-4 pb-3 text-left font-semibold"
+          >
+            {section.kicker}
+          </th>
+          <th scope="col" class="kicker w-[54%] pb-3 text-center font-semibold">
+            amount
+          </th>
+          <th scope="col" class="w-[6%] pb-3">
+            <span class="sr-only">変更</span>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        {section.rows.map((row) => {
+          return (
+            <tr class="border-b border-(--rule)/60 last:border-b-0">
+              <th scope="row" class="py-4 pr-4 text-lg text-left font-bold">
+                {row.label}
+              </th>
+              <td class="py-4 text-lg text-center whitespace-nowrap tabular-nums font-bold">
+                {formatAmount(row.amount)}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+    <hr class="border-t border-(--rule)" />
+  </div>
+</section>

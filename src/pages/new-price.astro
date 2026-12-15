@@ -1,0 +1,57 @@
+---
+import BaseLayout from "#/layouts/BaseLayout.astro";
+import OptionPriceTable from "#/components/new-price/OptionPriceTable.astro";
+import ServicePriceTable from "#/components/new-price/ServicePriceTable.astro";
+import RequestFormSection from "#/components/new-price/RequestFormSection.astro";
+
+/*
+  2027年1月からの新料金。serviceId をキーにしているので、price.json の並び順が
+  変わっても、別のサービスの料金と取り違えない。
+  追加料金は変更しないので書かない（sections の unchanged を参照）。
+*/
+---
+
+<BaseLayout
+  title="New Price — Quearts"
+  description="2027年1月1日のご依頼から適用する新しい料金と、現行の料金との比較です。"
+>
+  <main class="page-wrap px-4 py-16 sm:px-6 sm:py-20">
+    <p class="kicker mb-4">Contact / Price</p>
+    <h1 class="display text-3xl sm:text-5xl">New Price</h1>
+    <p class="mt-6 mb-0 max-w-2xl text-sm leading-7 text-(--ink-soft)">
+      2027年1月1日のご依頼より、下記のとおりに料金を改定します。
+    </p>
+    <hr class="rule-line mt-8" />
+
+    <section
+      aria-label="適用期間"
+      class="mt-12 flex flex-col gap-4 sm:flex-row"
+    >
+      <div class="flex flex-1 flex-col gap-2 rounded-[10px] px-7 py-6 ring-1 ring-(--rule)">
+        <p class="kicker m-0">Current</p>
+        <p class="m-0 text-xl font-bold tracking-[0.04em]">
+          2026.12.31 までのお申し込み
+        </p>
+        <p class="m-0 text-[0.8125rem] leading-7 text-(--ink-soft)">
+          現行の料金で承ります。納品が2027年になっても変わりません。
+        </p>
+      </div>
+      <div class="flex flex-1 flex-col gap-2 rounded-[10px] bg-(--paper-sub) px-7 py-6 ring-1 ring-(--accent)/60">
+        <p class="kicker m-0 text-(--accent)">New</p>
+        <p class="m-0 text-xl font-bold tracking-[0.04em]">
+          2027.01.01 ～のお申し込み
+        </p>
+        <p class="m-0 text-[0.8125rem] leading-7 text-(--ink-soft)">
+          新しい料金で承ります。
+        </p>
+      </div>
+    </section>
+    <section class="flex flex-col justify-center items-center">
+      <ServicePriceTable />
+      <OptionPriceTable />
+    </section>
+    <section class="flex flex-col justify-center items-center mt-10">
+      <RequestFormSection />
+    </section>
+  </main>
+</BaseLayout>
