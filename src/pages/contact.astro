@@ -7,6 +7,7 @@ import ServicesSection from "#/components/contact/ServicesSection.astro";
 import RequestFlowSection from "#/components/contact/RequestFlowSection.astro";
 import RequestFormSection from "#/components/contact/RequestFormSection.astro";
 import PriceTableSection from "#/components/contact/PriceTableSection.astro";
+import NoticeNewPrice from "#/components/contact/NoticeNewPrice.astro";
 ---
 
 <BaseLayout
@@ -16,9 +17,7 @@ import PriceTableSection from "#/components/contact/PriceTableSection.astro";
   <main class="page-wrap px-4 py-16 sm:px-6 sm:py-20">
     <Reveal>
       <p class="kicker mb-4">Contact</p>
-      <div
-        class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between"
-      >
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 class="display text-3xl sm:text-5xl">Request</h1>
           <p class="mt-6 mb-0 max-w-2xl text-sm leading-7 text-(--ink-soft)">
@@ -30,6 +29,7 @@ import PriceTableSection from "#/components/contact/PriceTableSection.astro";
     </Reveal>
 
     <Reveal class="mt-12">
+      <NoticeNewPrice />
       <StatusSection />
       <Accordion>
         <ServicesSection />

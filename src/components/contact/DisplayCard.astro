@@ -11,6 +11,7 @@ type Props = {
 }
 
 const { id, index, title, kicker, summary } = Astro.props
+const hasIndex = Boolean(index)
 const headingId = `${id}-heading`
 const panelId = `${id}-panel`
 ---
@@ -26,20 +27,38 @@ const panelId = `${id}-panel`
   )}
 >
   <h3 class="m-0">
+    {/* index を渡さないときは番号の列ごとなくし、タイトルを左端から始める。 */}
     <div
       id={headingId}
-      class="grid w-full grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1 px-4 py-6 text-left sm:grid-cols-[2rem_minmax(0,1fr)_auto_auto] sm:px-6"
+      class={cn(
+        'grid w-full items-center gap-x-4 gap-y-1 px-4 py-6 text-left sm:px-6',
+        hasIndex
+          ? 'grid-cols-[2rem_minmax(0,1fr)_auto] sm:grid-cols-[2rem_minmax(0,1fr)_auto_auto]'
+          : 'grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_auto_auto]',
+      )}
     >
-      <span class="kicker col-start-1 row-start-1 tracking-[0.14em]">
-        {index}
-      </span>
-      <span class="col-start-2 row-start-1 flex min-w-0 items-baseline gap-3">
+      {hasIndex && (
+        <span class="kicker col-start-1 row-start-1 tracking-[0.14em]">
+          {index}
+        </span>
+      )}
+      <span
+        class={cn(
+          'row-start-1 flex min-w-0 items-baseline gap-3',
+          hasIndex ? 'col-start-2' : 'col-start-1',
+        )}
+      >
         <span class="text-xl font-bold tracking-[0.04em] text-(--ink) sm:text-2xl">
           {title}
         </span>
         <span class="kicker hidden sm:inline">{kicker}</span>
       </span>
-      <span class="col-start-2 row-start-2 min-w-0 truncate text-sm text-(--ink-soft) sm:col-start-3 sm:row-start-1 sm:max-w-80">
+      <span
+        class={cn(
+          'row-start-2 min-w-0 truncate text-sm text-(--ink-soft) sm:row-start-1 sm:max-w-80',
+          hasIndex ? 'col-start-2 sm:col-start-3' : 'col-start-1 sm:col-start-2',
+        )}
+      >
         <slot name="summary">{summary}</slot>
       </span>
     </div>
@@ -51,7 +70,13 @@ const panelId = `${id}-panel`
     class="grid grid-rows-[1fr]"
   >
     <div class="overflow-hidden">
-      <div class="mx-4 border-t border-(--rule) pt-6 pb-8 sm:mr-6 sm:ml-18">
+      {/* 番号があるときは、本文の左端をタイトルの左端（番号の列の右）に揃える。 */}
+      <div
+        class={cn(
+          'mx-4 border-t border-(--rule) pt-6 pb-8 sm:mr-6',
+          hasIndex ? 'sm:ml-18' : 'sm:ml-6',
+        )}
+      >
         <slot />
       </div>
     </div>
