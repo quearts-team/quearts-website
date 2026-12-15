@@ -1,0 +1,93 @@
+---
+import { prices } from "#/models/contact/price.model";
+import type { PriceRow } from "#/models/contact/price.model";
+import { ArrowRight } from "@lucide/astro";
+
+const newAmounts: Partial<Record<string, string>> = {
+  "all-in-one": "30000",
+  composition: "15000",
+  lyrics: "10000",
+  arrangement: "15000",
+  mix: "10000",
+  "streaming-bgm": "10000",
+};
+
+const isBasePrice = (row: PriceRow) => /^\d+$/.test(row.amount);
+const formatAmount = (amount: string) =>
+  /^\d+$/.test(amount) ? `￥${amount}〜` : amount;
+
+const section = {
+  index: "01",
+  title: "制作料金",
+  kicker: "Service",
+  rows: prices.filter(isBasePrice),
+};
+---
+
+<section class="mt-14 flex w-full flex-col gap-5">
+  <div class="flex items-baseline gap-4">
+    <span class="text-[0.8125rem] font-semibold text-(--ink-soft)">01</span>
+    <h2 class="m-0 text-[1.375rem] font-bold tracking-[0.04em]">
+      {section.title}
+    </h2>
+  </div>
+  {/* スマホでは表が収まらないことがあるので、横にスクロールさせる */}
+  {/*
+    列幅は 40 / 22 / 10 / 28%。矢印の列の中心は 67%。
+  */}
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-120 table-fixed border-collapse text-sm">
+      <thead>
+        <tr class="border-b border-(--rule)">
+          <th
+            scope="col"
+            class="kicker w-[40%] pr-4 pb-3 text-left font-semibold"
+          >
+            {section.kicker}
+          </th>
+          <th scope="col" class="kicker w-[22%] pb-3 text-right font-semibold">
+            old-amount
+          </th>
+          <th scope="col" class="w-[10%] pb-3">
+            <span class="sr-only">変更</span>
+          </th>
+          <th
+            scope="col"
+            class="kicker w-[28%] pb-3 text-left font-semibold text-(--accent)"
+          >
+            2027.01〜
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        {section.rows.map((row) => {
+          const newAmount = newAmounts[row.serviceId];
+          return (
+            <tr class="border-b border-(--rule)/60 last:border-b-0">
+              <th scope="row" class="py-4 pr-4 text-left font-bold">
+                {row.label}
+              </th>
+              <td
+                class:list={[
+                  "py-4 text-right whitespace-nowrap text-(--ink-soft) tabular-nums",
+                ]}
+              >
+                {formatAmount(row.amount)}
+              </td>
+              <td class="py-4 text-center text-(--accent)">
+                <ArrowRight
+                  size={18}
+                  class="inline-block align-middle"
+                  aria-hidden="true"
+                />
+              </td>
+              <td class="py-4 text-left text-lg font-bold whitespace-nowrap tabular-nums">
+                {newAmount && formatAmount(newAmount)}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</section>

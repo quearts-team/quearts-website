@@ -18,7 +18,7 @@ const section = {
 };
 ---
 
-<section class="mt-14 flex flex-col gap-5">
+<section class="mt-14 flex w-full flex-col gap-5">
   <div class="flex items-baseline gap-4">
     <span class="text-[0.8125rem] font-semibold text-(--ink-soft)">02</span>
     <h2 class="m-0 text-[1.375rem] font-bold tracking-[0.04em]">
@@ -31,7 +31,7 @@ const section = {
   {/* スマホでは表が収まらないことがあるので、横にスクロールさせる */}
   <div class="overflow-x-auto">
     {/*
-      old-amount 列の中心を、制作料金の表の矢印列の中心（40% + 22% + 10%/2 = 67%）に揃える。
+      amount 列の中心を、制作料金の表の矢印列の中心（40% + 22% + 10%/2 = 67%）に揃える。
       40% + 54%/2 = 67% になるように幅を決め、文字は中央揃えにする。
       table-fixed にして、中身の長さで列幅が変わらないようにしている（new-price.astro の表も同じ）。
     */}
@@ -45,7 +45,7 @@ const section = {
             {section.kicker}
           </th>
           <th scope="col" class="kicker w-[54%] pb-3 text-center font-semibold">
-            old-amount
+            amount
           </th>
           <th scope="col" class="w-[6%] pb-3">
             <span class="sr-only">変更</span>
