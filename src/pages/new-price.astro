@@ -2,6 +2,7 @@
 import BaseLayout from "#/layouts/BaseLayout.astro";
 import OptionPriceTable from "#/components/new-price/OptionPriceTable.astro";
 import ServicePriceTable from "#/components/new-price/ServicePriceTable.astro";
+import RequestFormSection from "#/components/new-price/RequestFormSection.astro";
 
 /*
   2027年1月からの新料金。serviceId をキーにしているので、price.json の並び順が
@@ -45,29 +46,12 @@ import ServicePriceTable from "#/components/new-price/ServicePriceTable.astro";
         </p>
       </div>
     </section>
-
     <section class="flex flex-col justify-center items-center">
       <ServicePriceTable />
       <OptionPriceTable />
     </section>
-
-    <p class="mt-6 mb-0 text-sm leading-7 text-(--ink-soft)">
-      追加料金の％は、制作料金の合計金額に対する割合です。お支払いは基本PayPalもしくは銀行振込になります。
-    </p>
-
-    <div class="mt-14 flex flex-wrap gap-3">
-      <a
-        href="/contact#request"
-        class="inline-flex min-h-12 items-center rounded-full bg-(--ink) px-7 text-sm font-semibold tracking-[0.04em] text-(--paper) no-underline transition-opacity hover:opacity-80"
-      >
-        依頼フォームへ
-      </a>
-      <a
-        href="/contact"
-        class="inline-flex min-h-12 items-center rounded-full px-7 text-sm font-semibold tracking-[0.04em] text-(--ink) no-underline ring-1 ring-(--rule) transition-opacity hover:opacity-80"
-      >
-        Contact ページに戻る
-      </a>
-    </div>
+    <section class="flex flex-col justify-center items-center mt-10">
+      <RequestFormSection />
+    </section>
   </main>
 </BaseLayout>

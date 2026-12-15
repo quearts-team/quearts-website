@@ -24,9 +24,12 @@ const section = {
       {section.title}
     </h2>
   </div>
-  {section.note && (
+  <div class="flex flex-col gap-0">
     <p class="m-0 text-sm leading-7 text-(--ink-soft)">{section.note}</p>
-  )}
+    <p class="mb-0 text-sm leading-7 text-(--ink-soft)">
+      追加料金の％は、制作料金の合計金額に対する割合です。お支払いは基本PayPalもしくは銀行振込になります。
+    </p>
+  </div>
   {/* スマホでは表が収まらないことがあるので、横にスクロールさせる */}
   <div class="overflow-x-auto">
     {/*
@@ -66,5 +69,6 @@ const section = {
         })}
       </tbody>
     </table>
+    <hr class="border-t border-(--rule)" />
   </div>
 </section>
