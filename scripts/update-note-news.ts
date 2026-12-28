@@ -1,5 +1,5 @@
 // note の RSS を読み、news.json にまだない「本日の初見」の記事を追加する。
-// GitHub Actions（.github/workflows/update-data.yml）から毎日実行する。
+// GitHub Actions（.github/workflows/update-note-news.yml）から毎日実行する。
 // ローカルでも `node scripts/update-note-news.ts` で同じように動く。
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import type { News } from '#/models/news'
@@ -73,6 +73,11 @@ if (added.length === 0) {
   for (const n of added) console.log(`追加: ${n.releasedAt} ${n.url}`)
 }
 
-// GitHub Actions では、追加件数をワークフローに渡す（コミットするかの判断とメッセージに使う）
+// GitHub Actions では、追加件数と記事の日付をワークフローに渡す
+// （件数はコミットするかの判断、日付はコミットメッセージに使う）
+const dates = [...new Set(added.map((n) => n.releasedAt))].join('、')
 if (process.env.GITHUB_OUTPUT)
-  appendFileSync(process.env.GITHUB_OUTPUT, `added=${added.length}\n`)
+  appendFileSync(
+    process.env.GITHUB_OUTPUT,
+    `added=${added.length}\ndates=${dates}\n`,
+  )
