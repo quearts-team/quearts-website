@@ -3,37 +3,37 @@
     "serviceId": "all-in-one",
     "label": "一括制作",
     "description": "作曲・編曲・作詞・MIXすべてを一気通貫で担当します",
-    "amount": "20000"
+    "amount": "30000"
   },
   {
     "serviceId": "composition",
     "label": "作曲",
     "description": "メロディ・コード進行の制作。ボカロ曲／歌モノ／BGMに対応します",
-    "amount": "10000"
+    "amount": "15000"
   },
   {
     "serviceId": "lyrics",
     "label": "作詞",
     "description": "楽曲コンセプトに合わせた作詞。物語性のある歌詞が得意です",
-    "amount": "5000"
+    "amount": "10000"
   },
   {
     "serviceId": "arrangement",
     "label": "編曲",
     "description": "既存曲・デモからのアレンジ、トラックメイクを担当します",
-    "amount": "10000"
+    "amount": "15000"
   },
   {
     "serviceId": "mix",
     "label": "MIX",
     "description": "ボーカル・各トラックの音量バランス調整と仕上げを行います",
-    "amount": "5000"
+    "amount": "10000"
   },
   {
     "serviceId": "streaming-bgm",
     "label": "配信用BGM制作",
     "description": "配信や動画で使えるループ可能な BGM を制作します",
-    "amount": "5000"
+    "amount": "10000"
   },
   {
     "serviceId": "retake-from-begening",
